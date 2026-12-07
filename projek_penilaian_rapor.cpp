@@ -9,6 +9,13 @@ struct Orang{
     double hasil;
 };
 
+void ask(){
+    int value;
+    cout<<"Berapa banyak data yang ingin anda masukkan?\n";
+    cin>>value;
+    return value;
+};
+
 void isiData(Orang data_orang[], int n) {
     data_orang[0] = {"Takbir\t", 86, 89, 85,};
     data_orang[1] = {"Rehan\t",  88, 83, 85,};
