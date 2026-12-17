@@ -18,13 +18,12 @@ int ask(){
 };
 
 void isiData(Orang data_orang[], int value) {
-    int value_mahasiswa=ask();
-
-    for(int l=0;l<=value_mahasiswa;l++){
+    cin.ignore();
+    for(int l=0;l<=value;l++){
         cout<<"Data ke-"<<l+1<<endl;
 
-        cout<<"Nama : ";cin.ignore();
-        getline(cin);
+        cout<<"Nama : ";
+        getline(cin,data_orang[l].nama);
     }
 
     for (int i=0;i<value;i++){
