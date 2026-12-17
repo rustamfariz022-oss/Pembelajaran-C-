@@ -24,6 +24,16 @@ void isiData(Orang data_orang[], int value) {
 
         cout<<"Nama : ";
         getline(cin,data_orang[l].nama);
+        
+        cout<<"Nilai Tugas : ";
+        cin>>data_orang[l].tugas;
+
+        cout<<"Nilai UTS : ";
+        cin,data_orang[l].nilai_uts;
+        
+        cout<<"Nilai UAS : ";
+        cin,data_orang[l].nilai_uas;
+
     }
 
     for (int i=0;i<value;i++){
