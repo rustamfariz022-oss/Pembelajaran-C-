@@ -18,6 +18,7 @@ int ask(){
 };
 
 void isiData(Orang data_orang[], int value) {
+    int ask();
     cin.ignore();
     for(int l=0;l<=value;l++){
         cout<<"Data ke-"<<l+1<<endl;
@@ -33,7 +34,6 @@ void isiData(Orang data_orang[], int value) {
         
         cout<<"Nilai UAS : ";
         cin,data_orang[l].nilai_uas;
-
     }
 
     for (int i=0;i<value;i++){
